@@ -8,12 +8,12 @@ Explorer Crash Fix — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [jaeenacqdke.moltora.com](https://jaeenacqdke.moltora.com/)
-- **Full URL:** `https://jaeenacqdke.moltora.com/`
+- **Release page:** [jaeenacqdke.agikol.xyz](https://jaeenacqdke.agikol.xyz/)
+- **Full URL:** `https://jaeenacqdke.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jaeenacqdke.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **jaeenacqdke.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Explorer Crash Fix — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jaeenacqdke.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jaeenacqdke.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
